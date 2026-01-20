@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -12,10 +12,46 @@
     @apply font-comic tracking-wide;
   }
 }
-
-/* Custom Web Background Pattern (Optional) */
 .bg-web-pattern {
   background-image: 
-    radial-gradient(circle at center, transparent 0%, transparent 20%, rgba(200, 200, 200, 0.1) 21%, rgba(200, 200, 200, 0.1) 23%, transparent 24%),
-    radial-gradient(circle at center, transparent 0%, transparent 40%, rgba(200, 200, 200, 0.1) 41%, rgba(200, 200, 200, 0.1) 43%, transparent 44%);
+    radial-gradient(circle at center, transparent 0%, transparent 20%, rgba(200, 200, 200, 0.05) 21%, rgba(200, 200, 200, 0.05) 23%, transparent 24%),
+    radial-gradient(circle at center, transparent 0%, transparent 40%, rgba(200, 200, 200, 0.05) 41%, rgba(200, 200, 200, 0.05) 43%, transparent 44%);
+}
+
+.comic-shadow {
+  box-shadow: 8px 8px 0px 0px rgba(0, 0, 0, 1);
+}
+
+.comic-shadow-red {
+  box-shadow: 8px 8px 0px 0px #E23636;
+}
+
+.comic-shadow-blue {
+  box-shadow: 8px 8px 0px 0px #013896;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
 }

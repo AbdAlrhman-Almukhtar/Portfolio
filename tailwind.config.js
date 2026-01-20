@@ -14,7 +14,7 @@ export default {
       },
       fontFamily: {
         'comic': ['Bangers', 'cursive'],
-        'sans': ['Inter', 'sans-serif'],
+        'sans': ['Outfit', 'sans-serif'],
       }
     },
   },
