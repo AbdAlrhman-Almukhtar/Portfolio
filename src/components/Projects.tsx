@@ -1,7 +1,9 @@
 import { useRef, useEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-
+import aqarakLogo from '../assets/aqarak_logo.png';
+import thimarLogo from '../assets/thimar_logo.png';
+import iPhone15Logo from '../assets/iphone15.png';
 gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
@@ -10,21 +12,21 @@ const projects = [
         description: 'AI real estate platform with valuation models (83% accuracy) and LLM-powered discovery assistant.',
         tags: ['React', 'FastAPI', 'Python', 'Scikit-Learn'],
         color: 'border-spider-red',
-        image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1973&auto=format&fit=crop'
+        image: aqarakLogo
     },
     {
         title: 'Thimar App',
         description: 'Investment platform for syndicated funding. Recognized at App Olympics (UAE) and Crown Prince Award.',
         tags: ['Flutter', 'Node.js', 'FinTech'],
         color: 'border-spider-blue',
-        image: 'https://images.unsplash.com/photo-1551288049-bbbda536339a?q=80&w=2070&auto=format&fit=crop'
+        image: thimarLogo
     },
     {
         title: 'iPhone-15 Website',
         description: 'Sleek, interactive 3D product page with color variants and custom camera angles.',
         tags: ['React', 'Three.js', 'GSAP'],
         color: 'border-spider-dark',
-        image: 'https://images.unsplash.com/photo-1695048133142-1a20484d2569?q=80&w=2070&auto=format&fit=crop'
+        image: iPhone15Logo
     },
     {
         title: 'PC-2 Mock Judge',
