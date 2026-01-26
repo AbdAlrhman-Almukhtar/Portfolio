@@ -1,7 +1,7 @@
 import { useRef, useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { gsap } from 'gsap';
-import { FaLinkedin, FaGithub, FaEnvelope, FaTimes, FaAddressCard } from 'react-icons/fa';
+import { FaLinkedin, FaGithub, FaEnvelope, FaTimes } from 'react-icons/fa';
 import comic1 from '../assets/coffee.jpg';
 
 interface SocialCardProps {
@@ -66,8 +66,8 @@ const SocialCard = ({ isOpen, onClose }: SocialCardProps) => {
             >
                 <div className="bg-spider-dark p-4 md:p-6 flex items-center justify-between border-b-8 border-spider-red">
                     <div className="flex items-center gap-4">
-                        <div className="w-10 h-10 md:w-12 md:h-12 bg-white flex items-center justify-center rotate-3 border-2 border-spider-red">
-                            <FaAddressCard className="text-spider-dark text-xl md:text-2xl" />
+                        <div className="w-14 h-14 md:w-16 md:h-16 bg-white flex items-center justify-center rotate-3 border-2 border-spider-red overflow-hidden">
+                            <img src="/spiderman-logo.svg" className="w-full h-full p-2 object-contain" alt="Identity Icon" />
                         </div>
                         <div>
                             <h2 className="font-comic text-white text-2xl md:text-4xl font-black uppercase leading-none italic">PERSONNEL FILE</h2>

@@ -8,17 +8,17 @@ const experiences = [
     {
         role: 'Full Stack Web Developer (Intern → Part-Time)',
         company: 'Amanah Global',
-        period: 'Jun 2025 - Dec 2025',
+        period: 'Jun 2025 - Sep 2025 (Intern) • Sep 2025 - Jan 2026 (Part-Time)',
         description: 'Led end-to-end delivery of an Admin Panel. Built reusable React + TypeScript components and responsive layouts. Implemented FastAPI + SQLAlchemy backend services with JWT authentication.',
         tech: ['React', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Tailwind'],
         color: 'border-spider-red'
     },
     {
-        role: 'Development Team Lead',
-        company: 'GDG (ASU)',
+        role: 'Core Team Member (Development Team)',
+        company: 'Google Developer Group ASU',
         period: '2024 - Present',
-        description: 'Previously a Core Team Member, now leading the development team. Responsible for technical strategy, mentoring members, and delivering community-focused web tools.',
-        tech: ['Leadership', 'System Design', 'Community Building'],
+        description: 'Core member of the development team across both years. Contributing to technical strategy, implementing community web tools, and supporting team-wide technical growth.',
+        tech: ['Technical Strategy', 'System Design', 'Web Development'],
         color: 'border-spider-blue'
     },
     {
