@@ -62,17 +62,6 @@ const Hero = () => {
             panel.addEventListener('mouseleave', handleMouseLeave);
         });
     }, []);
-
-    const scrollToSection = (href: string) => {
-        const element = document.querySelector(href);
-        if (element) {
-            window.scrollTo({
-                top: (element as HTMLElement).offsetTop - 100,
-                behavior: 'smooth'
-            });
-        }
-    };
-
     return (
         <section
             id="home"
@@ -93,9 +82,9 @@ const Hero = () => {
                         </span>
                     </div>
 
-                    <h1 className="text-7xl md:text-[12rem] font-comic text-spider-dark text-center leading-[1.05] uppercase tracking-normal mt-4">
-                        <span className="block drop-shadow-[5px_5px_0px_#E23636]">ABD ALRHMAN</span>
-                        <span className="block text-spider-red stroke-text-thick drop-shadow-[7px_7px_0px_#000]">ALMUKHTAR</span>
+                    <h1 className="text-7xl md:text-[11rem] font-comic text-spider-dark text-center leading-[1.05] uppercase tracking-normal mt-4 overflow-visible px-10">
+                        <span className="block drop-shadow-[5px_5px_0px_#E23636] pr-4">ABD ALRHMAN</span>
+                        <span className="block text-spider-red stroke-text-thick drop-shadow-[7px_7px_0px_#000] pr-4">ALMUKHTAR</span>
                     </h1>
 
                     <p className="font-comic text-spider-dark/80 text-xl uppercase tracking-widest italic animate-pulse mt-8">
@@ -141,15 +130,8 @@ const Hero = () => {
                     </div>
                 </div>
                 <div className="flex flex-col items-center gap-8 px-4">
-                    <a
-                        href="#projects"
-                        className="group/btn relative inline-flex items-center gap-4 bg-spider-red text-white py-6 px-16 border-4 border-spider-dark comic-shadow-small hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-300 font-comic text-3xl font-black italic uppercase tracking-tighter"
-                    >
-                        ENTER HQ
-                        <span className="group-hover:translate-x-2 transition-transform">→</span>
-                    </a>
                     <div className="flex justify-center mt-4">
-                        <div className="relative group cursor-pointer" onClick={() => scrollToSection('#projects')}>
+                        <div className="relative group cursor-pointer">
                             <div className="absolute inset-0 bg-spider-dark rotate-1 group-hover:rotate-0 transition-transform"></div>
                             <div className="relative bg-white text-spider-dark px-10 py-4 border-4 border-spider-dark font-comic text-lg font-black uppercase tracking-widest italic flex items-center gap-4">
                                 Continues in Mission Gallery

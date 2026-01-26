@@ -1,6 +1,5 @@
 import { useRef, useEffect, useState } from 'react';
 import { gsap } from 'gsap';
-import { FaSpider } from 'react-icons/fa';
 import SocialCard from './SocialCard';
 
 const Navbar = () => {
@@ -62,15 +61,15 @@ const Navbar = () => {
                     className="bg-spider-dark border-4 border-white p-3 rotate-[-1deg] comic-shadow-small cursor-pointer group flex items-center gap-4 transition-transform hover:rotate-0"
                     onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 >
-                    <div className="w-12 h-12 bg-spider-red flex items-center justify-center border-2 border-white transform group-hover:scale-110 transition-transform">
-                        <FaSpider className="text-white text-xl" />
+                    <div className="w-16 h-16 bg-spider-red flex items-center justify-center border-2 border-white transform group-hover:scale-110 transition-transform">
+                        <img src="/spiderman-logo.svg" className="w-full h-full p-2 object-contain" alt="Logo" />
                     </div>
                     <div className="pr-4">
                         <div className="font-comic text-white text-3xl font-black uppercase tracking-tight leading-none">
                             SPIDER-DEV
                         </div>
                         <div className="font-comic text-spider-red text-xs uppercase tracking-[0.2em] mt-1">
-                            EST. 2024
+                            EST. 2022
                         </div>
                     </div>
                 </div>
