@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import aqarakLogo from '../assets/aqarak.png';
 import thimarLogo from '../assets/thimar_logo.png';
 import iPhone15Logo from '../assets/iphone15.png';
+import gdgLogo from '../assets/gdg-website.png';
 gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
@@ -36,12 +37,13 @@ const projects = [
         demo: 'https://iphone15.example.com'
     },
     {
-        title: 'PC-2 Mock Judge',
-        description: 'Prototype judging system using multithreading for parallel submissions and results reporting.',
-        tags: ['Python', 'Multithreading', 'CLI'],
-        color: 'border-spider-red',
-        image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop',
-        isLogo: false
+        title: 'GDG on Campus - ASU Website & Admin Dashboard',
+        description: 'Elite landing page and administrative hub for GDG ASU. Built for performance with fluid animations and responsive design.',
+        tags: ['React', 'TypeScript', 'Tailwind', 'GSAP'],
+        color: 'border-spider-blue',
+        image: gdgLogo,
+        isLogo: false,
+        github: 'https://github.com/AbdAlrhman-Almukhtar/GDG-ASU-Landing-Website'
     }
 ];
 

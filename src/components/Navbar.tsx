@@ -15,7 +15,7 @@ const Navbar = () => {
             hasDropdown: true,
             dropdown: [
                 { category: 'AI & Real Estate', items: ['Aqarak Platform', 'Valuation Model', 'LLM Assistant'] },
-                { category: 'Systems & FinTech', items: ['Thimar App', 'PC-2 Mock Judge', 'Security JWT'] }
+                { category: 'Systems & Web', items: ['Thimar App', 'GDG ASU Website', 'Security JWT'] }
             ]
         },
         { name: 'History', href: '#experience' },
