@@ -1,6 +1,7 @@
 import { useRef, useEffect } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import Loader from './Loader';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -29,6 +30,9 @@ const Contact = () => {
             <div className="max-w-6xl mx-auto px-4 relative z-10" ref={containerRef}>
                 <div className="flex flex-col lg:flex-row items-stretch border-4 border-spider-dark bg-white comic-shadow transform lg:-rotate-1">
                     <div className="lg:w-2/5 bg-spider-dark text-white p-12 flex flex-col justify-between relative overflow-hidden">
+                        <div className="absolute inset-0 opacity-[0.07] pointer-events-none"
+                            style={{ backgroundImage: 'radial-gradient(#fff 1px, transparent 0)', backgroundSize: '12px 12px' }}></div>
+
                         <div className="relative z-10">
                             <div className="bg-spider-red text-white inline-block px-3 py-1 font-comic text-xs uppercase tracking-[0.2em] mb-8">
                                 Extra! Extra!
@@ -40,6 +44,10 @@ const Contact = () => {
                                 "In a world of complex bugs, one developer stands ready to swing into action."
                             </p>
                         </div>
+                        <div className="absolute top-0 right-4 opacity-30 scale-50 -translate-y-[20%]">
+                            <Loader />
+                        </div>
+
                         <div className="relative z-10 space-y-6 pt-12 border-t border-white/20">
                             <div className="flex items-center gap-4 group cursor-pointer">
                                 <div className="p-3 bg-white/10 rounded-full group-hover:bg-spider-red transition-colors">
