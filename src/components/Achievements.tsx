@@ -96,6 +96,7 @@ const achievements = [
         stats: '3rd Place'
     },
 ];
+
 const Achievements = () => {
     const containerRef = useRef<HTMLDivElement>(null);
     const [isOpened, setIsOpened] = useState(false);
@@ -132,18 +133,18 @@ const Achievements = () => {
 
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full" ref={containerRef}>
                 <div className="flex flex-col items-center text-center mb-16">
-                    <h2 className="text-5xl md:text-8xl font-comic text-spider-dark mb-4 leading-none uppercase tracking-tighter">
-                        ACCOMPLISHED <span className="text-spider-red italic">MISSIONS</span>
+                    <h2 className="text-6xl md:text-9xl font-comic text-spider-dark mb-4 leading-none uppercase tracking-normal">
+                        KEY <span className="text-spider-red italic">ACHIEVEMENTS</span>
                     </h2>
-                    <p className="text-gray-500 max-w-xl font-sans font-medium italic text-xl opacity-80 leading-relaxed">
-                        "With great skill comes great recognition." – Tracking my latest victory points and badges.
+                    <p className="text-gray-600 max-w-2xl font-sans font-semibold italic text-2xl opacity-90 leading-relaxed">
+                        Recognitions and awards from competitive programming and events.
                     </p>
                 </div>
 
                 {!isOpened ? (
                     <div className="flex flex-col items-center justify-center py-20 animate-pulse-slow">
-                        <div className="mb-32 text-spider-dark font-comic text-2xl uppercase tracking-widest opacity-60 text-center">
-                            Click to reveal Mission Dossiers
+                        <div className="mb-32 text-spider-dark font-comic text-3xl uppercase tracking-widest opacity-80 text-center">
+                            Click to reveal Achievements
                         </div>
                         <Folder
                             color="#E23636"
@@ -182,26 +183,26 @@ const Achievements = () => {
                                     </div>
 
                                     <div className="p-8 pb-10 flex-grow flex flex-col">
-                                        <h4 className="text-spider-red font-comic text-sm tracking-[0.2em] mb-2 uppercase italic">{item.subtitle}</h4>
+                                        <h4 className="text-spider-red font-comic text-sm tracking-[0.2em] mb-2 uppercase italic text-base">{item.subtitle}</h4>
                                         <h3 className="text-3xl font-comic text-spider-dark mb-4 leading-none uppercase tracking-tight">
                                             {item.title}
                                         </h3>
-                                        <p className="text-gray-600 font-sans font-medium mb-6 leading-relaxed text-sm">
+                                        <p className="text-gray-600 font-sans font-medium mb-6 leading-relaxed text-base">
                                             {item.description}
                                         </p>
 
                                         {item.certificate && (
                                             <div className="mt-auto pt-4 border-t border-spider-dark/5">
                                                 <div className="flex flex-col">
-                                                    <span className="text-[10px] uppercase tracking-widest text-spider-dark/40 font-bold mb-1">Dossier Intel</span>
+                                                    <span className="text-[12px] uppercase tracking-widest text-spider-dark/60 font-black mb-1">CERTIFICATE</span>
                                                     <a
                                                         href={item.certificate}
                                                         target="_blank"
                                                         rel="noopener noreferrer"
-                                                        className="flex items-center gap-2 text-spider-blue font-bold hover:text-spider-red transition-colors group/cert w-fit"
+                                                        className="flex items-center gap-2 text-spider-blue font-black hover:text-spider-red transition-colors group/cert w-fit text-base"
                                                     >
                                                         <FaFileAlt className="text-lg group-hover/cert:scale-110 transition-transform" />
-                                                        <span className="text-xs underline decoration-2 underline-offset-4">Open Certificate</span>
+                                                        <span className="underline decoration-2 underline-offset-4">Open Document</span>
                                                     </a>
                                                 </div>
                                             </div>
@@ -216,7 +217,7 @@ const Achievements = () => {
             </div>
 
             <div className="absolute -bottom-10 -right-10 text-[20rem] font-comic opacity-[0.03] select-none pointer-events-none -rotate-12 translate-y-20">
-                VICTOR
+                AWARDS
             </div>
         </section>
     );

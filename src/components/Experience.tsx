@@ -58,16 +58,16 @@ const Experience = () => {
         <section id="experience" className="py-24 bg-white relative overflow-hidden">
             <div className="absolute top-0 left-0 w-full h-full opacity-[0.02] pointer-events-none select-none">
                 <div className="text-[30rem] font-comic font-black rotate-12 -translate-x-20 translate-y-20">
-                    EXP
+                    JOURNEY
                 </div>
             </div>
             <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10" ref={sectionRef}>
                 <div className="text-center mb-20">
-                    <div className="inline-block bg-spider-blue text-white font-comic px-4 py-1 text-sm uppercase tracking-widest mb-4 rotate-1">
-                        Career Timeline
+                    <div className="inline-block bg-spider-blue text-white font-comic px-6 py-2 text-base uppercase tracking-widest mb-4 rotate-1">
+                        CAREER JOURNEY
                     </div>
-                    <h2 className="text-5xl md:text-8xl font-comic text-spider-dark leading-none uppercase tracking-tighter">
-                        MISSION <span className="text-spider-red italic">HISTORY</span>
+                    <h2 className="text-6xl md:text-9xl font-comic text-spider-dark leading-none uppercase tracking-normal">
+                        WORK <span className="text-spider-red italic">EXPERIENCE</span>
                     </h2>
                 </div>
                 <div className="relative">
@@ -82,21 +82,21 @@ const Experience = () => {
                                 <div className="absolute left-1/2 -translate-x-1/2 w-8 h-8 bg-white border-4 border-spider-red rounded-full z-20 hidden md:block shadow-lg shadow-spider-red/20"></div>
                                 <div className={`w-full md:w-1/2 ${index % 2 === 0 ? 'md:pr-20 md:text-right' : 'md:pl-20 md:text-left'}`}>
                                     <div className="bg-white border-4 border-spider-dark p-10 comic-shadow hover:translate-y-[-8px] transition-all duration-300 group">
-                                        <span className="text-spider-red font-comic text-lg tracking-widest block mb-2 italic">
+                                        <span className="text-spider-red font-comic text-2xl tracking-widest block mb-2 italic">
                                             {exp.period}
                                         </span>
-                                        <h3 className="text-3xl font-comic text-spider-dark mb-2 uppercase tracking-tight group-hover:text-spider-blue transition-colors">
+                                        <h3 className="text-4xl font-comic text-spider-dark mb-2 uppercase tracking-tight group-hover:text-spider-blue transition-colors">
                                             {exp.role}
                                         </h3>
-                                        <p className="text-spider-blue font-comic font-bold text-xl mb-6 uppercase">
+                                        <p className="text-spider-blue font-comic font-bold text-2xl mb-6 uppercase">
                                             @ {exp.company}
                                         </p>
-                                        <p className="text-gray-600 font-sans font-medium text-lg mb-8 leading-relaxed">
+                                        <p className="text-gray-600 font-sans font-semibold text-xl mb-8 leading-relaxed">
                                             {exp.description}
                                         </p>
                                         <div className={`flex flex-wrap gap-2 ${index % 2 === 0 ? 'md:justify-end' : 'md:justify-start'}`}>
                                             {exp.tech.map(t => (
-                                                <span key={t} className="bg-spider-dark text-white text-[12px] font-black px-4 py-1 uppercase italic tracking-wider">
+                                                <span key={t} className="bg-spider-dark text-white text-[14px] font-black px-4 py-1 uppercase italic tracking-wider">
                                                     {t}
                                                 </span>
                                             ))}
