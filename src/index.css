@@ -90,3 +90,19 @@
   animation-delay: 2s;
 }
 
+.stroke-text-thin {
+  -webkit-text-stroke: 1.5px #140243;
+  paint-order: stroke fill;
+}
+
+.comic-shadow-small {
+  box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+@keyframes slow-spin {
+  from { transform: translate(-50%, -50%) rotate(0deg); }
+  to { transform: translate(-50%, -50%) rotate(360deg); }
+}
+
+.animate-slow-spin {
+  animation: slow-spin 30s linear infinite;
+}

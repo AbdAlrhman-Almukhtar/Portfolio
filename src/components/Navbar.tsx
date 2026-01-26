@@ -1,16 +1,18 @@
 import { useRef, useEffect, useState } from 'react';
 import { gsap } from 'gsap';
 import { FaSpider } from 'react-icons/fa';
+import SocialCard from './SocialCard';
 
 const Navbar = () => {
     const navRef = useRef<HTMLDivElement>(null);
     const [activeSection, setActiveSection] = useState('home');
+    const [isSocialOpen, setIsSocialOpen] = useState(false);
 
     const navLinks = [
         { name: 'PROJECTS', href: '#projects' },
         { name: 'EXPERIENCE', href: '#experience' },
         { name: 'ACHIEVEMENTS', href: '#achievements' },
-        { name: 'CONTACT', href: '#contact' },
+
     ];
 
     useEffect(() => {
@@ -20,7 +22,7 @@ const Navbar = () => {
         );
 
         const handleScroll = () => {
-            const sections = ['home', 'projects', 'experience', 'achievements', 'contact'];
+            const sections = ['home', 'projects', 'experience', 'achievements'];
             const scrollPosition = window.scrollY + 250;
 
             for (const section of sections) {
@@ -98,13 +100,14 @@ const Navbar = () => {
                         RESUME
                     </a>
                     <button
-                        onClick={() => scrollToSection('#contact')}
+                        onClick={() => setIsSocialOpen(true)}
                         className="bg-spider-red text-white px-8 py-3 border-4 border-spider-dark font-comic font-black text-base uppercase tracking-wider hover:bg-white hover:text-spider-red transition-all duration-300 comic-shadow-small"
                     >
                         GET IN TOUCH
                     </button>
                 </div>
             </div>
+            <SocialCard isOpen={isSocialOpen} onClose={() => setIsSocialOpen(false)} />
         </nav>
     );
 };
