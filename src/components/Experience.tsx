@@ -18,7 +18,7 @@ const experiences = [
         company: 'Google Developer Group ASU',
         period: '2024 - Present',
         description: 'Core member of the development team across both years. Contributing to technical strategy, implementing community web tools, and supporting team-wide technical growth.',
-        tech: ['Technical Strategy', 'System Design', 'Web Development'],
+        tech: ['System Design', 'Web Development', 'Event Org'],
         color: 'border-spider-blue'
     },
     {
