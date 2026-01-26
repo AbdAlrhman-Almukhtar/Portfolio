@@ -16,7 +16,7 @@ const projects = [
         image: aqarakLogo,
         isLogo: false,
         github: 'https://github.com/AbdAlrhman-Almukhtar/Aqarak',
-        demo: 'https://aqarak.example.com'
+        demo: 'https://aqarak-bzu1.onrender.com'
     },
     {
         title: 'Thimar App',
@@ -34,7 +34,7 @@ const projects = [
         image: iPhone15Logo,
         isLogo: true,
         github: 'https://github.com/AbdAlrhman-Almukhtar/iPhone-15',
-        demo: 'https://iphone15.example.com'
+        demo: 'https://main.d3sm58gn3z4jn5.amplifyapp.com'
     },
     {
         title: 'GDG on Campus - ASU Website & Admin Dashboard',
