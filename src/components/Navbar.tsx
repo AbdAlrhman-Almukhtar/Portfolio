@@ -88,17 +88,21 @@ const Navbar = () => {
         >
             <div className="max-w-6xl mx-auto flex items-center justify-between bg-white/[0.9] backdrop-blur-2xl border border-black/10 h-20 rounded-full px-6 shadow-[0_12px_40px_rgba(0,0,0,0.12)] pointer-events-auto relative">
                 <div className="flex items-center gap-3 pl-3 cursor-pointer group" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-                    <div className="w-10 h-10 bg-spider-dark rounded-xl flex items-center justify-center group-hover:bg-spider-red transition-all duration-500 transform group-hover:rotate-12">
-                        <FaSpider className="text-white text-xl" />
+                    <div className="w-12 h-12 bg-spider-dark rounded-2xl flex items-center justify-center group-hover:bg-spider-red transition-all duration-500 transform group-hover:rotate-[360deg] shadow-lg group-hover:shadow-spider-red/40">
+                        <FaSpider className="text-white text-2xl" />
                     </div>
-                    <span className="font-comic font-bold text-spider-dark tracking-tighter text-2xl">
-                        A<span className="text-spider-red text-3xl">B</span>D
-                    </span>
+                    <div className="flex flex-col -gap-1">
+                        <span className="font-comic font-black text-spider-dark tracking-tighter text-3xl leading-none">
+                            A<span className="text-spider-red">B</span>D
+                        </span>
+                        <span className="text-[10px] font-black tracking-[0.3em] text-spider-dark/40 uppercase">Dev-Slinger</span>
+                    </div>
                 </div>
+
                 <div className="flex items-center gap-2 relative">
                     <div
                         ref={pillRef}
-                        className="absolute h-12 bg-black/5 rounded-full -z-10 opacity-0 pointer-events-none"
+                        className="absolute h-12 bg-spider-red/10 rounded-full -z-10 opacity-0 pointer-events-none border border-spider-red/20"
                     ></div>
 
                     {navLinks.map((link) => (
@@ -110,26 +114,26 @@ const Navbar = () => {
                                 e.preventDefault();
                                 scrollToSection(link.href);
                             }}
-                            className={`px-6 py-3 text-[16px] font-bold tracking-wide transition-colors duration-300 ${hoveredLink === link.name ? 'text-spider-red' : 'text-spider-dark/80'}`}
+                            className={`px-6 py-3 text-[16px] font-black uppercase tracking-widest transition-colors duration-300 ${hoveredLink === link.name ? 'text-spider-red' : 'text-spider-dark/70'}`}
                         >
                             {link.name}
                         </a>
                     ))}
                 </div>
+
                 <div className="flex items-center gap-4 pr-1">
                     <a
                         href="/resume.pdf"
                         download
-                        className="hidden lg:flex items-center gap-2 bg-white border-2 border-spider-dark text-spider-dark px-6 py-3 rounded-full text-[15px] font-extrabold hover:bg-spider-dark hover:text-white transition-all duration-300 active:scale-95"
+                        className="hidden lg:flex items-center gap-2 bg-white border-2 border-spider-dark text-spider-dark px-6 py-3 rounded-xl text-[14px] font-black uppercase tracking-tighter hover:bg-spider-dark hover:text-white transition-all duration-300 comic-shadow h-12"
                     >
-                        <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" /></svg>
-                        Download CV
+                        Dossier
                     </a>
                     <button
                         onClick={() => scrollToSection('#contact')}
-                        className="bg-spider-dark text-white px-8 py-3.5 rounded-full text-[15px] font-extrabold hover:bg-spider-red hover:shadow-xl hover:shadow-spider-red/30 active:scale-95 transition-all duration-300"
+                        className="bg-spider-red text-white px-8 py-3 rounded-xl text-[14px] font-black uppercase tracking-widest border-2 border-spider-dark hover:translate-x-1 hover:translate-y-1 hover:shadow-none transition-all duration-300 comic-shadow-red h-12"
                     >
-                        Signal Me
+                        SIGNAL ME
                     </button>
                 </div>
                 <div
