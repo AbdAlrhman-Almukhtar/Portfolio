@@ -60,8 +60,8 @@ const achievements = [
         stats: 'Rank #19'
     },
     {
-        title: 'HOC 2 Winner',
-        subtitle: 'Hour of Code #2',
+        title: 'HOC 5 Winner',
+        subtitle: 'Hour of Code #5',
         description: 'Won 1st place in the fast-paced algorithmic challenge during the official Hour of Code event.',
         icon: <FaTrophy className="text-3xl" />,
         image: hoc2,
@@ -69,8 +69,8 @@ const achievements = [
         stats: '1st Place'
     },
     {
-        title: 'ACC 2 Runner-up',
-        subtitle: 'ASU Coding Cup 2',
+        title: 'ACC 10 Runner-up',
+        subtitle: 'ASU Coding Cup #10',
         description: 'Secured 2nd place in the university-wide competitive programming contest.',
         icon: <FaAward className="text-3xl" />,
         image: acc2,
@@ -78,8 +78,8 @@ const achievements = [
         stats: '2nd Place'
     },
     {
-        title: 'HOC 1 Runner-up',
-        subtitle: 'Hour of Code #1',
+        title: 'HOC 4 Runner-up',
+        subtitle: 'Hour of Code #4',
         description: 'Finished as the runner-up in the first official Hour of Code problem-solving competition.',
         icon: <FaAward className="text-3xl" />,
         image: hoc1,
@@ -87,8 +87,8 @@ const achievements = [
         stats: '2nd Place'
     },
     {
-        title: 'ACC 1 Third Place',
-        subtitle: 'ASU Coding Cup 1',
+        title: 'ACC 8 Third Place',
+        subtitle: 'ASU Coding Cup #8',
         description: 'Placed 3rd in the inaugural ASU Coding Cup, laying the foundation for competitive growth.',
         icon: <FaTrophy className="text-3xl" />,
         image: acc1,
