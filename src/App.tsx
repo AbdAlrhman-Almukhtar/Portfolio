@@ -21,8 +21,9 @@ function App() {
   if (loading) return <Loader />;
 
   return (
-    <div className="bg-spider-light min-h-screen text-spider-dark selection:bg-spider-red selection:text-white">
+    <div className="bg-spider-light min-h-screen text-spider-dark selection:bg-spider-red selection:text-white relative">
       <CustomCursor />
+
       <Navbar />
       <Hero />
       <Achievements />

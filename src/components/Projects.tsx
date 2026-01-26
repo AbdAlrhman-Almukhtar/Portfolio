@@ -160,7 +160,7 @@ const Projects = () => {
                                     </div>
                                 </div>
                                 <div className="p-10">
-                                    <h3 className="text-4xl font-comic mb-6 text-spider-dark group-hover:text-spider-red transition-colors italic uppercase leading-none tracking-tighter">
+                                    <h3 className="text-4xl font-comic mb-6 text-spider-dark group-hover:text-spider-red transition-colors italic uppercase leading-tight tracking-tight">
                                         {project.title}
                                     </h3>
                                     <p className="text-gray-600 mb-10 font-sans font-medium text-lg leading-relaxed">
