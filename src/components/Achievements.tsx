@@ -12,7 +12,7 @@ import jcpc25 from '../assets/jcpc25.jpg';
 import acpc25 from '../assets/acpc25.jpg';
 import ammancpc25 from '../assets/ammancpc25.jpg';
 import jcpc23cert from '../assets/jcpc23.pdf';
-import jcpc25cert from '../assets/Jcpc25.pdf';
+import jcpc25cert from '../assets/jcpc25.pdf';
 import acpc25cert from '../assets/acpc25.pdf';
 import ammancpc25cert from '../assets/ammancpc25.pdf';
 
