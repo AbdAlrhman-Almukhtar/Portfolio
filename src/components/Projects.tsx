@@ -32,7 +32,7 @@ const projects = [
         tags: ['React', 'Three.js', 'GSAP'],
         color: 'border-spider-dark',
         image: iPhone15Logo,
-        isLogo: false,
+        isLogo: true,
         github: 'https://github.com/AbdAlrhman-Almukhtar/iPhone-15',
         demo: 'https://iphone15.example.com'
     },
@@ -152,7 +152,7 @@ const Projects = () => {
                                     <img
                                         src={project.image}
                                         alt={project.title}
-                                        className={`w-full h-full ${project.isLogo ? 'object-contain p-10 bg-gray-50' : 'object-cover object-top'} group-hover:scale-105 transition-transform duration-700`}
+                                        className={`w-full h-full ${project.isLogo ? 'object-contain p-2' : 'object-cover object-top'} group-hover:scale-105 transition-transform duration-700`}
                                     />
                                     <div className="absolute inset-0 bg-spider-red opacity-0 group-hover:opacity-10 transition-opacity duration-300"></div>
                                     <div className={`absolute bottom-4 left-4 ${index % 2 === 0 ? 'bg-spider-red' : 'bg-spider-blue'} text-white font-comic px-4 py-1 text-lg uppercase italic border-2 border-spider-dark comic-shadow`}>
