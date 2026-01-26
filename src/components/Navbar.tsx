@@ -9,9 +9,9 @@ const Navbar = () => {
 
     const navLinks = [
         { name: 'ABOUT', href: '#about' },
+        { name: 'ACHIEVEMENTS', href: '#achievements' },
         { name: 'PROJECTS', href: '#projects' },
         { name: 'EXPERIENCE', href: '#experience' },
-        { name: 'ACHIEVEMENTS', href: '#achievements' },
     ];
 
     useEffect(() => {
