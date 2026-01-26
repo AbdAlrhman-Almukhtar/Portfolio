@@ -7,10 +7,10 @@ const Navbar = () => {
     const [activeSection, setActiveSection] = useState('home');
 
     const navLinks = [
-        { name: 'MISSIONS', href: '#projects' },
-        { name: 'HISTORY', href: '#experience' },
-        { name: 'VICTORIES', href: '#achievements' },
-        { name: 'SIGNAL', href: '#contact' },
+        { name: 'PROJECTS', href: '#projects' },
+        { name: 'EXPERIENCE', href: '#experience' },
+        { name: 'ACHIEVEMENTS', href: '#achievements' },
+        { name: 'CONTACT', href: '#contact' },
     ];
 
     useEffect(() => {
@@ -64,24 +64,24 @@ const Navbar = () => {
                         <FaSpider className="text-white text-xl" />
                     </div>
                     <div className="pr-4">
-                        <div className="font-comic text-white text-2xl font-black uppercase tracking-tighter leading-none">
+                        <div className="font-comic text-white text-3xl font-black uppercase tracking-tight leading-none">
                             SPIDER-DEV
                         </div>
-                        <div className="font-comic text-spider-red text-[10px] uppercase tracking-[0.2em]">
+                        <div className="font-comic text-spider-red text-xs uppercase tracking-[0.2em] mt-1">
                             EST. 2024
                         </div>
                     </div>
                 </div>
-                <div className="hidden lg:flex items-center bg-white border-4 border-spider-dark p-1 rotate-[0.5deg] comic-shadow-small">
+                <div className="hidden lg:flex items-center bg-white border-4 border-spider-dark p-1 comic-shadow-small">
                     {navLinks.map((link) => {
                         const isActive = activeSection === link.href.substring(1);
                         return (
                             <button
                                 key={link.name}
                                 onClick={() => scrollToSection(link.href)}
-                                className={`relative px-5 py-2 font-comic font-black text-xs uppercase tracking-widest transition-all duration-300 ${isActive
-                                        ? 'text-spider-red bg-spider-dark/5'
-                                        : 'text-spider-dark hover:text-spider-red'
+                                className={`relative px-6 py-3 font-comic font-black text-lg uppercase tracking-wide transition-all duration-300 ${isActive
+                                    ? 'text-spider-red bg-spider-dark/5'
+                                    : 'text-spider-dark hover:text-spider-red'
                                     }`}
                             >
                                 {link.name}
@@ -89,19 +89,19 @@ const Navbar = () => {
                         );
                     })}
                 </div>
-                <div className="flex items-center gap-4 rotate-[-0.5deg]">
+                <div className="flex items-center gap-4">
                     <a
                         href="/Abd-alrhman-Almukhtar.pdf"
                         download
-                        className="hidden sm:flex bg-spider-blue text-white px-6 py-3 border-4 border-spider-dark font-comic font-black text-xs uppercase tracking-tight hover:bg-white hover:text-spider-blue transition-all duration-300 comic-shadow-small"
+                        className="hidden sm:flex bg-spider-blue text-white px-8 py-3 border-4 border-spider-dark font-comic font-black text-base uppercase tracking-wider hover:bg-white hover:text-spider-blue transition-all duration-300 comic-shadow-small"
                     >
-                        DOSSIER
+                        RESUME
                     </a>
                     <button
                         onClick={() => scrollToSection('#contact')}
-                        className="bg-spider-red text-white px-6 py-3 border-4 border-spider-dark font-comic font-black text-xs uppercase tracking-tight hover:bg-white hover:text-spider-red transition-all duration-300 comic-shadow-small"
+                        className="bg-spider-red text-white px-8 py-3 border-4 border-spider-dark font-comic font-black text-base uppercase tracking-wider hover:bg-white hover:text-spider-red transition-all duration-300 comic-shadow-small"
                     >
-                        SIGNAL ME
+                        GET IN TOUCH
                     </button>
                 </div>
             </div>

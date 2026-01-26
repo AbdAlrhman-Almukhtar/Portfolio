@@ -87,23 +87,23 @@ const Hero = () => {
 
             <div className="max-w-7xl mx-auto px-6 relative z-10 w-full">
                 <div className="flex flex-col items-center mb-16 space-y-4">
-                    <div className="bg-spider-red px-6 py-2 border-4 border-spider-dark transform rotate-[-1deg] comic-shadow-small">
-                        <span className="font-comic text-white text-sm uppercase tracking-[0.2em] font-black italic">
-                            Origin Story: Archive #001
+                    <div className="bg-spider-red px-8 py-3 border-4 border-spider-dark transform rotate-[-1deg] comic-shadow-small space-x-4">
+                        <span className="font-comic text-white text-base uppercase tracking-widest font-black italic">
+                            THE ORIGIN STORY
                         </span>
                     </div>
 
-                    <h1 className="text-6xl md:text-[11rem] font-comic text-spider-dark text-center leading-[0.9] uppercase tracking-tighter">
+                    <h1 className="text-7xl md:text-[12rem] font-comic text-spider-dark text-center leading-[1.05] uppercase tracking-normal mt-4">
                         <span className="block drop-shadow-[5px_5px_0px_#E23636]">ABD ALRHMAN</span>
                         <span className="block text-spider-red stroke-text-thick drop-shadow-[7px_7px_0px_#000]">ALMUKHTAR</span>
                     </h1>
 
-                    <p className="font-comic text-spider-dark/60 text-lg uppercase tracking-widest italic animate-pulse">
-                        Scroll to uncover the developer's journey
+                    <p className="font-comic text-spider-dark/80 text-xl uppercase tracking-widest italic animate-pulse mt-8">
+                        SCROLL TO EXPLORE
                     </p>
                 </div>
                 <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-12 mb-16">
-                        <div ref={panel1Ref} className="comic-panel group">
+                    <div ref={panel1Ref} className="comic-panel group">
                         <div className="relative h-[480px] lg:h-[580px] bg-white border-8 border-spider-dark comic-shadow-intense overflow-hidden">
                             <img
                                 src={comic1}
