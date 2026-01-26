@@ -124,7 +124,7 @@ const Hero = () => {
                     </p>
                 </div>
             </div>
-            <div className="max-w-7xl mx-auto px-6 pt-10 pb-32 relative z-10 w-full">
+            <div id="about" className="max-w-7xl mx-auto px-6 pt-10 pb-32 relative z-10 w-full">
                 <div className="flex flex-col items-center text-center mb-20">
                     <div className="bg-spider-red text-white px-8 py-2 border-4 border-spider-dark mb-6 transform -rotate-1 comic-shadow-small font-comic font-black uppercase text-base italic tracking-[0.2em] leading-none">
                         QUICK FACTS
