@@ -104,9 +104,6 @@ const Experience = () => {
                     </div>
                 </div>
             </div>
-            <div className="absolute bottom-0 right-0 opacity-[0.02] text-[20rem] font-comic font-black pointer-events-none select-none translate-y-1/2">
-                HISTORY
-            </div>
         </section>
     );
 };
