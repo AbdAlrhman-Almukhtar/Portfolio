@@ -8,10 +8,10 @@ const Navbar = () => {
     const [isSocialOpen, setIsSocialOpen] = useState(false);
 
     const navLinks = [
+        { name: 'ABOUT', href: '#about' },
         { name: 'PROJECTS', href: '#projects' },
         { name: 'EXPERIENCE', href: '#experience' },
         { name: 'ACHIEVEMENTS', href: '#achievements' },
-
     ];
 
     useEffect(() => {
@@ -21,7 +21,7 @@ const Navbar = () => {
         );
 
         const handleScroll = () => {
-            const sections = ['home', 'projects', 'experience', 'achievements'];
+            const sections = ['home', 'about', 'projects', 'experience', 'achievements'];
             const scrollPosition = window.scrollY + 250;
 
             for (const section of sections) {
