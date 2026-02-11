@@ -25,7 +25,6 @@ const AchievementCard = ({ achievement }: AchievementCardProps) => {
                         </div>
                     </div>
                 </div>
-
                 <div className="p-8 pb-10 flex-grow flex flex-col">
                     <h4 className="text-spider-red font-comic text-sm tracking-[0.2em] mb-2 uppercase italic text-base">{achievement.subtitle}</h4>
                     <h3 className="text-3xl font-comic text-spider-dark mb-4 leading-none uppercase tracking-tight">
@@ -34,7 +33,6 @@ const AchievementCard = ({ achievement }: AchievementCardProps) => {
                     <p className="text-gray-600 font-sans font-medium mb-6 leading-relaxed text-base">
                         {achievement.description}
                     </p>
-
                     {achievement.certificate && (
                         <div className="mt-auto pt-4 border-t border-spider-dark/5">
                             <div className="flex flex-col">

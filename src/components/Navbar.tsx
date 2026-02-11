@@ -9,6 +9,7 @@ const Navbar = () => {
 
     const navLinks = [
         { name: 'ABOUT', href: '#about' },
+        { name: 'SKILLS', href: '#skills' },
         { name: 'ACHIEVEMENTS', href: '#achievements' },
         { name: 'PROJECTS', href: '#projects' },
         { name: 'EXPERIENCE', href: '#experience' },
@@ -21,7 +22,7 @@ const Navbar = () => {
         );
 
         const handleScroll = () => {
-            const sections = ['home', 'about', 'projects', 'experience', 'achievements'];
+            const sections = ['home', 'about', 'skills', 'projects', 'experience', 'achievements'];
             const scrollPosition = window.scrollY + 250;
 
             for (const section of sections) {
