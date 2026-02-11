@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Skills from './components/Skills';
 import Achievements from './components/Achievements';
 import Experience from './components/Experience';
 import Projects from './components/Projects';
@@ -21,10 +22,10 @@ function App() {
 
   return (
     <div className="bg-spider-light min-h-screen text-spider-dark selection:bg-spider-red selection:text-white relative">
-      <CustomCursor />
-
+      <CustomCursor /
       <Navbar />
       <Hero />
+      <Skills />
       <Achievements />
       <Experience />
       <Projects />

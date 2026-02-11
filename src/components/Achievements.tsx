@@ -13,11 +13,11 @@ const Achievements = () => {
     const [isOpened, setIsOpened] = useState(false);
 
     useEffect(() => {
-        if (!isOpened) return;
-
+        if (!isOpened) 
+            return;
         const el = containerRef.current;
-        if (!el) return;
-
+        if (!el) 
+            return;
         gsap.fromTo('.achievement-card',
             {
                 scale: 0.9,
@@ -44,7 +44,8 @@ const Achievements = () => {
                     <div className="absolute -top-12 md:-left-4 bg-[#FFEB3B] border-2 border-spider-dark px-4 py-1 comic-shadow-small rotate-[-2deg] hidden md:block">
                         <span className="font-comic text-spider-dark text-xs font-black uppercase tracking-widest italic">Editor's Choice!</span>
                     </div>
-                    <div className="bg-spider-red text-white px-8 py-2 border-4 border-spider-dark mb-8 transform -rotate-1 comic-shadow-small font-comic font-black uppercase text-base italic tracking-[0.2em] leading-none">
+                    <div className="bg-spider-red text-white px-8 py-2 border-4 border-spider-dark mb-8 transform -rotate-1 
+                    comic-shadow-small font-comic font-black uppercase text-base italic tracking-[0.2em] leading-none">
                         THE VICTORY LOG
                     </div>
 
@@ -66,9 +67,15 @@ const Achievements = () => {
                                     size={3}
                                     onToggle={(isOpen) => isOpen && setTimeout(() => setIsOpened(true), 400)}
                                     items={[
-                                        <div className="w-full h-full flex items-center justify-center bg-white"><FaTrophy className="text-5xl text-yellow-500" /></div>,
-                                        <div className="w-full h-full flex items-center justify-center"><FaAward className="text-5xl text-spider-blue" /></div>,
-                                        <div className="w-full h-full flex items-center justify-center bg-white"><FaTerminal className="text-5xl text-spider-dark" /></div>
+                                        <div className="w-full h-full flex items-center justify-center bg-white">
+                                            <FaTrophy className="text-5xl text-yellow-500" />
+                                            </div>,
+                                        <div className="w-full h-full flex items-center justify-center">
+                                            <FaAward className="text-5xl text-spider-blue" />
+                                            </div>,
+                                        <div className="w-full h-full flex items-center justify-center bg-white">
+                                            <FaTerminal className="text-5xl text-spider-dark" />
+                                            </div>
                                     ]}
                                 />
                             </div>
